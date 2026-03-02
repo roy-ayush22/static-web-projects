@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>pokemon app</title>
+  </head>
+  <body
+    style="display: flex; flex-direction: column; min-height: 100vh; margin: 0"
+  >
+    <h1>The Pokemon</h1>
+    <p>select the number of pokemon cards you have to display</p>
+    <div
+      class="container"
+      style="display: flex; justify-content: center; gap: 20px"
+    >
+      <div class="left">
+        <label>Enter Number of Cards:</label>
+        <input type="text" name="" id="number-card" />
+      </div>
+      <div class="right">
+        <label>Select Category of Pokemon: </label>
+        <select name="" id="category-card">
+          <option value="select" selected disabled>Select Categoty</option>
+          <option value="fire">Fire</option>
+          <option value="water">Water</option>
+          <option value="grass">Grass</option>
+          <option value="electric">Electricity</option>
+        </select>
+      </div>
+    </div>
+    <div
+      class="button"
+      style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px 0;
+      "
+    >
+      <button id="submit-button">Display Card</button>
+    </div>
+    <script src="./script.js"></script>
+    <hr />
+    <div class="footer" style="display: flex; justify-content: center; margin-top: auto;">
+      <footer>Powered By <a href="https://pokeapi.co/">PokeAPI</a></footer>
+    </div>
+  </body>
+</html>
