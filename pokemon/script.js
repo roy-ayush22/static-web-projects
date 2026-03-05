@@ -1,17 +1,19 @@
-const button = document.getElementById("submit-button");
+const submitButton = document.getElementById("submit-button");
 
-button.addEventListener("click", async function () {
-  const numberOfCards = document.getElementById("number-card").value;
-  const category = document.getElementById("category-card").value;
+const fetchData = async () => {
+  const noOfCards = document.getElementById("number-card").value;
+  const pokemonCatogory = document.getElementById("category-card").value;
 
-  // Step 1: fetch all pokemon of that type
-  const typeResponse = await fetch(`https://pokeapi.co/api/v2/type/${category}`);
-  const typeData = await typeResponse.json();
+  const dataResponse = await fetch(
+    `https://pokeapi.co/api/v2/type/${pokemonCatogory}`,
+  );
+  const jsonResponse = await dataResponse.json();
 
-  // Step 2: get the list of pokemon of that type
-  const pokemonList = typeData.pokemon.slice(0, numberOfCards);
+  const pokemonList = jsonResponse.pokemon.slice(0, noOfCards);
 
-  // Step 3: fetch individual pokemon data
+  const cardContainer = document.getElementById("card-container");
+  cardContainer.innerHTML = "";
+
   for (let i = 0; i < pokemonList.length; i++) {
     const pokemonUrl = pokemonList[i].pokemon.url;
     const response = await fetch(pokemonUrl);
@@ -19,8 +21,17 @@ button.addEventListener("click", async function () {
 
     const name = data.name;
     const image = data.sprites.front_default;
-    const abilities = data.abilities.map((a) => a.ability.name).join(", ");
+    const abilities = data.abilities.map((a) => a.ability.name);
 
-    console.log(name, image, abilities);
+    const card = document.createElement("div");
+    card.classList.add("card");
+    card.innerHTML = `
+      <img src="${image}" alt="${name}" />
+      <h2>${name}</h2>
+      <p>Abilities: ${abilities.join(", ")}</p>
+    `;
+    cardContainer.appendChild(card);
   }
-});
+};
+
+submitButton.addEventListener("click", fetchData);
