@@ -1,0 +1,104 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0c0c0f;
+  --border: #1e1e2e;
+  --accent: #c9a96e;
+  --text: #e8e4dc;
+  --muted: #5a5a72;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  width: 300px;
+  padding: 24px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.label {
+  font-family: "DM Mono", monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Random quote section */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#popup-quote {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+#popup-author {
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+}
+
+/* Favorite section */
+#fav-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#fav-quote {
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--muted);
+}
+#fav-author {
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  display: none;
+}
+
+/* Button */
+button {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 9px 0;
+  cursor: pointer;
+  border-radius: 2px;
+  width: 100%;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

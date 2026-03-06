@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tab Motivator</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=DM+Mono:wght@300&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="section">
+      <div class="label">Today's Quote</div>
+      <div id="popup-quote">Loading...</div>
+      <div id="popup-author"></div>
+      <button id="new-btn">↻ New Quote</button>
+    </div>
+
+    <div class="divider"></div>
+
+    <div id="fav-section">
+      <div class="label">Saved Favorite</div>
+      <div id="fav-quote">No favorite saved yet.</div>
+      <div id="fav-author"></div>
+    </div>
+
+    <script src="quotes.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

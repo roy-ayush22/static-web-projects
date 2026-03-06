@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>New Tab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Mono:wght@300&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="clock-block">
+        <div id="clock">00:00</div>
+        <div id="date">Monday, January 1</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="quote-block" id="quote-block">
+        <div id="quote-text">"Loading..."</div>
+        <div id="quote-author">— Author</div>
+        <div class="btn-row">
+          <button id="refresh-btn">↻ New Quote</button>
+          <button id="fav-btn" title="Save as favorite">♡</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="quotes.js"></script>
+    <script src="newtab.js"></script>
+  </body>
+</html>

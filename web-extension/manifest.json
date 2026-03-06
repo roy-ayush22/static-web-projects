@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Quotes",
+  "version": "1.0",
+  "description": "replace every tab with new quotes",
+  "permission": ["storage"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Quotes"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
