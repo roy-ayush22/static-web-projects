@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Explorer</title>
+  </head>
+  <body>
+    <h1>Movie Explorer</h1>
+    <p>
+      an application that lets you fetch movies based on your preferences.
+      <br />
+      this application use public movie api available on the internet
+    </p>
+    <div style="display: flex" class="parent-container">
+      <div style="display: flex" class="left-container">
+        <div class="form">
+          <div>
+            <label for="genre">Select Genre</label>
+          </div>
+          <div>
+            <select id="genre-select">
+              <option value="select" selected disabled>Select</option>
+              <option value="action">Action</option>
+              <option value="horror">Horror</option>
+              <option value="adventure">Adventure</option>
+              <option value="thriller">Thriller</option>
+              <option value="comedy">Comedy</option>
+            </select>
+          </div>
+          <br />
+          <div>
+            <label for="movies">Number of Movies to Display</label>
+          </div>
+          <div>
+            <input type="number" id="movies-input" />
+          </div>
+          <br />
+          <div>
+            <button id="fetch-movies">Fetch Movies</button>
+          </div>
+        </div>
+      </div>
+      <div class="right-container"></div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
